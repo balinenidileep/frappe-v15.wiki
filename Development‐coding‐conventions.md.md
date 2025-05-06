@@ -94,10 +94,6 @@ def validate_quantities(self):
 - No strict docstring style enforced
 - Use docstrings to explain modules/classes when needed
 
-### Commit Messages
-- Use Conventional Commits (e.g., `feat:`, `fix:`, etc.)
-- Write descriptive commits, especially for shared custom apps
-
 ## Project Structure
 
 ### Bench Layout
